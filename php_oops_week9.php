@@ -133,7 +133,8 @@ var_dump("10" === "1e1"); //bool(false) "1e1" → scientific notation → (1 * 1
 
 //3.An abstract Notification class with two children, EmailNotification and SmsNotification,
 //  each implementing send() differently. Call both through the parent type.
-//Four Pillars of OOP :Encapsulation,Inheritance(must be implement all method),Abstraction(only abstract method must be implement),Polymorphism
+//Four Pillars of OOP :Encapsulation,Inheritance,,Polymorphism,
+//Abstraction(Abstract class->only abstract method must be implement,interface->(must be implement all method))
 abstract class Notification
 {
     abstract public function send();
